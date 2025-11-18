@@ -1,0 +1,296 @@
+:root {
+  font-family: 'Nunito', 'Spoqa Han Sans', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #3a2b20;
+  background-color: #fefcf6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #ffe8ef, transparent 50%),
+    radial-gradient(circle at bottom, #e5f7ff, transparent 50%),
+    #fefcf6;
+  padding: 2rem 1rem;
+}
+
+#app {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.main-container {
+  width: 100%;
+}
+
+.main-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.main-tag {
+  display: inline-block;
+  background: #7bdff2;
+  color: #154360;
+  border-radius: 999px;
+  padding: 0.3rem 1rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.main-header h1 {
+  font-size: 2.2rem;
+  margin: 0.7rem 0 0.4rem;
+  color: #3a2b20;
+}
+
+.main-header p {
+  margin: 0;
+  color: #5b4a3c;
+  font-size: 1.1rem;
+}
+
+.sections-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.section-card {
+  background: #ffffff;
+  border-radius: 2.5rem;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+  border: 6px solid;
+  display: flex;
+  flex-direction: column;
+  min-height: 500px;
+}
+
+.section-card--pink {
+  border-color: #f49cad;
+  box-shadow: 0 20px 45px rgba(244, 156, 172, 0.35);
+}
+
+.section-card--blue {
+  border-color: #7bdff2;
+  box-shadow: 0 20px 45px rgba(123, 223, 242, 0.35);
+}
+
+.section-card--green {
+  border-color: #b5ef8a;
+  box-shadow: 0 20px 45px rgba(181, 239, 138, 0.35);
+}
+
+.section-title {
+  font-size: 1.4rem;
+  margin: 0 0 1.5rem 0;
+  color: #3a2b20;
+  text-align: center;
+}
+
+.wish-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  flex: 1;
+}
+
+.wish-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: #fff6e6;
+  padding: 1rem 1.2rem;
+  border-radius: 1.5rem;
+  border: 3px solid #ffd166;
+}
+
+.wish-field span {
+  font-size: 0.95rem;
+  color: #6f4a28;
+  font-weight: 600;
+}
+
+.wish-field input,
+.wish-field textarea {
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  outline: none;
+  color: #3a2b20;
+  font-family: inherit;
+  resize: none;
+}
+
+.wish-field--textarea {
+  background: #f2ffea;
+  border-color: #b5ef8a;
+}
+
+.wish-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #3a2b20;
+  background: linear-gradient(120deg, #f49cad, #ffd166, #7bdff2, #c3f584);
+  background-size: 200% 200%;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-position 0.6s ease;
+  box-shadow: 0 12px 25px rgba(122, 136, 212, 0.25);
+  width: 100%;
+}
+
+.wish-button:hover {
+  transform: translateY(-2px);
+  background-position: 100% 0;
+}
+
+.wish-button:active {
+  transform: translateY(0);
+}
+
+.wish-status {
+  min-height: 1.2rem;
+  text-align: center;
+  margin: 0.5rem 0 0;
+  color: #5b4a3c;
+  font-size: 0.95rem;
+}
+
+/* 챗봇 스타일 */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 400px;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 300px;
+  max-height: 300px;
+}
+
+.chat-message {
+  padding: 0.75rem 1rem;
+  border-radius: 1.25rem;
+  max-width: 80%;
+  word-wrap: break-word;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.chat-message--user {
+  background: #ffd166;
+  color: #3a2b20;
+  align-self: flex-end;
+  border-bottom-right-radius: 0.25rem;
+}
+
+.chat-message--bot {
+  background: #7bdff2;
+  color: #154360;
+  align-self: flex-start;
+  border-bottom-left-radius: 0.25rem;
+}
+
+.chat-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 3px solid #7bdff2;
+  border-radius: 1.5rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  background: #ffffff;
+}
+
+.chat-button {
+  padding: 0.75rem 1.2rem;
+  border: none;
+  border-radius: 1.5rem;
+  background: #7bdff2;
+  color: #154360;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  font-size: 0.95rem;
+}
+
+.chat-button:hover {
+  transform: translateY(-2px);
+}
+
+/* 피드백 스타일 */
+.feedback-result {
+  margin-top: 1rem;
+  padding: 1.25rem;
+  background: #f2ffea;
+  border-radius: 1.5rem;
+  border: 3px solid #b5ef8a;
+}
+
+.feedback-result h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.1rem;
+  color: #3a2b20;
+}
+
+.feedback-content {
+  padding: 1rem;
+  background: #ffffff;
+  border-radius: 1rem;
+  color: #3a2b20;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 1200px) {
+  .sections-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .sections-container {
+    grid-template-columns: 1fr;
+  }
+
+  .section-card {
+    min-height: auto;
+  }
+
+  .main-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .chat-messages {
+    min-height: 200px;
+    max-height: 200px;
+  }
+}
